@@ -5,7 +5,7 @@ spring:
   datasource:
     url: jdbc:mysql://localhost:3306/user_registration
     username: root
-    password: "@root"
+    password: "SqlKodewala25@"
 
   jpa:
     hibernate:
